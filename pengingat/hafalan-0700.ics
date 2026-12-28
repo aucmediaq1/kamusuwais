@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kamus Arab Uwais//Hafalan//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hafalan-0700@kamusuwais
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T070000
+DTEND:20261230T071000
+RRULE:FREQ=DAILY
+SUMMARY:Hafalan hari ini: 3 kata Arab
+DESCRIPTION:Hafalkan 3 kata dan baca percakapannya.\n
+  https://aucmediaq1.github.io/kamusuwais/#hariini
+URL:https://aucmediaq1.github.io/kamusuwais/#hariini
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hafalan hari ini: 3 kata Arab
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
